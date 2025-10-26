@@ -204,6 +204,6 @@
 </div>
 
 <div align="center">
-  <h2>🚀 Ready for graduate software roles and exciting freelance opportunities! 🌟</h2>
+  <h2>🚀 Ready for software roles and exciting freelance opportunities! 🌟</h2>
 </div>
 
