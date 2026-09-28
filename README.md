@@ -221,6 +221,7 @@ I have also integrated **LM Studio with VS Code** to run local language models a
 
 | 🚀 Project            | 🛠️ Technologies                            | 🔗 Demo                                                                                                                                            |
 | --------------------- | ------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------- |
+| **localagent** | Electron, TypeScript, Node.js, Claude/OpenAI/Gemini, MCP | [![Repo](https://img.shields.io/badge/Repo-0078D4?style=flat-square\&logo=github\&logoColor=white)](https://github.com/lavuchandu169/localagent) |
 | **Coop Hub Platform** | React, TypeScript, Node.js, PostgreSQL, AWS | [![Live](https://img.shields.io/badge/Live-0078D4?style=flat-square\&logo=vercel\&logoColor=white)](https://coop-onboarding-adventure.vercel.app/) |
 | **Portfolio Website** | React, Tailwind CSS, Modern UI              | [![Live](https://img.shields.io/badge/Live-0078D4?style=flat-square\&logo=vercel\&logoColor=white)](https://chandu-portfolio-hub.vercel.app/)      |
 | **Space Voyager Hub** | React, Python, AWS, NASA API                | [![Live](https://img.shields.io/badge/Live-0078D4?style=flat-square\&logo=vercel\&logoColor=white)](https://nasa-expo.vercel.app/)                 |
